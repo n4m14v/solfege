@@ -1,0 +1,9 @@
+{
+    "name": "@solfege/eslint-config",
+    "version": "0.0.0",
+    "private": true,
+    "license": "MIT",
+    "dependencies": {
+        "eslint": "^9.0.0"
+    }
+}

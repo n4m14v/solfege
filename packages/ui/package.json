@@ -1,0 +1,23 @@
+{
+    "name": "@solfege/ui",
+    "version": "0.0.0",
+    "private": true,
+    "license": "MIT",
+    "main": "./src/index.tsx",
+    "types": "./src/index.tsx",
+    "scripts": {
+        "lint": "eslint \"src/**/*.ts*\"",
+        "typecheck": "tsc --noEmit"
+    },
+    "peerDependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+    },
+    "devDependencies": {
+        "@solfege/eslint-config": "workspace:*",
+        "@solfege/typescript-config": "workspace:*",
+        "@types/react": "^19.0.0",
+        "@types/react-dom": "^19.0.0",
+        "typescript": "^5.0.0"
+    }
+}
